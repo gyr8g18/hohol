@@ -1,0 +1,25 @@
+.color_h {
+  color: rgb(53, 30, 30);
+}
+.color_g {
+  color: blue ;
+}
+.color_j {
+  color: rgb(255, 204, 0) ;
+}
+.d_a {
+  color: rgb(37, 37, 37) ;
+}
+.fff {
+  color: rgb(255, 255, 255) ;
+}
+
+.omlet {
+  border-radius: 100px;
+  transition: 1s ;
+
+}
+.omlet:hover {
+  transform: scale(1.5);
+  rotate: 360deg;
+}
